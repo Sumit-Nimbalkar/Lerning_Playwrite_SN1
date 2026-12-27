@@ -1,0 +1,1 @@
+console.log("Hello Buddy I started my new journey with Javascript on 26th dec 2026")
