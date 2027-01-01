@@ -1,4 +1,4 @@
-// Store a function in a variable and call it later
+// Function as expression - Store a function in a variable and call it later
 
 const greet = function (name) {
     return (`Hello, ${name}`)

@@ -15,14 +15,14 @@ for (sumit of tests) {
     console.log(sumit);
 }
 
-console.log("****************")
+console.log("*******forEach*********")
 
 //Third way - forEach
 tests.forEach((sumit, index) => {
-    console.log(sumit, index)
+    console.log(`${index} ->  ${sumit} `)
 })
 
-console.log("****************")
+console.log("*******in*********")
 //Forth way - in 
 for (let h in tests) {
     console.log(h, "->", tests[h]);
